@@ -6,13 +6,13 @@
     },
     "bonds": {
       "total_eur": 27225.0,
-      "percentage": 53.58
+      "percentage": 53.57
     },
     "fundamenta": {
       "total_eur": 6826.0,
       "percentage": 13.43
     },
-    "total_eur": 50815.26
+    "total_eur": 50822.79
   },
   "goals": {
     "primary": {
@@ -64,14 +64,14 @@
     ]
   },
   "summary": {
-    "current_total": 50815.26,
+    "current_total": 50822.79,
     "primary_goal": 1000000,
     "progress_percent": 5.08,
     "next_milestone": {
       "target": 50000,
       "year": 2026,
-      "progress_percent": 101.63
+      "progress_percent": 101.65
     }
   },
-  "last_updated": "2026-12-05T09:31:14.799632Z"
+  "last_updated": "2026-12-05T18:36:57.598406Z"
 }
