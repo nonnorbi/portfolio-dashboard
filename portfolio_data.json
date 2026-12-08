@@ -1,18 +1,18 @@
 {
   "portfolio": {
     "etf": {
-      "total_eur": 6499.98,
-      "percentage": 12.74
+      "total_eur": 6496.88,
+      "percentage": 12.73
     },
     "bonds": {
-      "total_eur": 27519.0,
-      "percentage": 53.94
+      "total_eur": 27540.0,
+      "percentage": 53.96
     },
     "fundamenta": {
-      "total_eur": 6887.0,
+      "total_eur": 6892.0,
       "percentage": 13.5
     },
-    "total_eur": 51015.56
+    "total_eur": 51040.34
   },
   "goals": {
     "primary": {
@@ -64,14 +64,14 @@
     ]
   },
   "summary": {
-    "current_total": 51015.56,
+    "current_total": 51040.34,
     "primary_goal": 1000000,
     "progress_percent": 5.1,
     "next_milestone": {
       "target": 50000,
       "year": 2026,
-      "progress_percent": 102.03
+      "progress_percent": 102.08
     }
   },
-  "last_updated": "2026-12-07T20:01:41.325164Z"
+  "last_updated": "2026-12-08T06:49:26.968247Z"
 }
